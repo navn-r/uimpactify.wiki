@@ -1,9 +1,9 @@
 Demo Impact Learner
 
 ```
-email: 
-username: 
-password:
+email: teacher@gmail.com
+username: teacher
+password: teacher
 ```
 
 Demo Impact Consultant
