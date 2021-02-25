@@ -2,8 +2,8 @@ Demo Impact Learner
 
 ```
 email: 
-username: 
-password: 
+username: student@mail.com
+password: boundless
 ```
 
 Demo Impact Consultant
