@@ -1,9 +1,9 @@
 Demo Impact Learner
 
 ```
-email: teacher@gmail.com
-username: teacher
-password: teacher
+email: 
+username: 
+password: 
 ```
 
 Demo Impact Consultant
@@ -12,6 +12,13 @@ Demo Impact Consultant
 email: clara@mail.com
 password: boundless
 ```
+
+```
+email: teacher@gmail.com
+username: teacher
+password: teacher
+```
+
 
 Demo Social Initiative
 
