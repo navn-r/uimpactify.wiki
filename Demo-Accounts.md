@@ -22,6 +22,10 @@ Demo Social Initiative
 
 ```
 email: socialInitiative@gmail.com
-username: socialInitiative
 password: socialInitiative
+```
+
+```
+email: si@mail.com
+password: boundless
 ```
