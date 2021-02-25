@@ -5,6 +5,11 @@ email: student@mail.com
 password: boundless
 ```
 
+```
+email: samyak@gmail.com
+password: samyak
+```
+
 Demo Impact Consultant
 
 ```
