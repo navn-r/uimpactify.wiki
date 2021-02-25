@@ -9,9 +9,8 @@ password:
 Demo Impact Consultant
 
 ```
-email: 
-username: 
-password:
+email: clara@mail.com
+password: boundless
 ```
 
 Demo Social Initiative
