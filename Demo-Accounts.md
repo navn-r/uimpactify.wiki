@@ -21,7 +21,7 @@ password: teacher
 Demo Social Initiative
 
 ```
-email: 
-username: 
-password:
+email: socialInitiative@gmail.com
+username: socialInitiative
+password: socialInitiative
 ```
