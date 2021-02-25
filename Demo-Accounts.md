@@ -1,8 +1,7 @@
 Demo Impact Learner
 
 ```
-email: 
-username: student@mail.com
+email: student@mail.com
 password: boundless
 ```
 
