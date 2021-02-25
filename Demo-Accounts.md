@@ -14,7 +14,6 @@ password: boundless
 
 ```
 email: teacher@gmail.com
-username: teacher
 password: teacher
 ```
 
